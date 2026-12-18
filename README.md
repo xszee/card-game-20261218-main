@@ -1,8 +1,8 @@
 # card-game-20261218-main
 
 [![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
-[![make.fun rank](https://make.fun/badge/best-card-game-20261218-0000/rank/xszee/card-game-20261218-main.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
-[![make.fun reward](https://make.fun/badge/best-card-game-20261218-0000/reward/xszee/card-game-20261218-main.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![make.fun rank](https://make.fun/badge/best-card-game-20261218-0000/xszee/card-game-20261218-main/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![make.fun reward](https://make.fun/badge/best-card-game-20261218-0000/xszee/card-game-20261218-main/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 ## Emberfall Duels
 
